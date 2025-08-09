@@ -1,0 +1,18 @@
+Paciente: Geovane, CPF: 06407468854
+Médico: Eduard Composto, Especialidade: Cirurgia no osso
+Data: 2025-05-31
+Diagnóstico: Osso quebrado
+Prescrição: Cirurgia para ajeitar 
+------------------------------
+Paciente: Douglas motoboy, CPF: 1597530015
+Médico: Eduard newton, Especialidade: Neurociencia
+Data: 2001-05-10
+Diagnóstico: Ta lelé da cuca
+Prescrição: Precisa tomar uns remedio
+------------------------------
+Paciente: Geovane Quinhone, CPF: 06407469937
+Médico: Irineu, Especialidade: Cardiologista
+Data: 2022-05-10
+Diagnóstico: Dor
+Prescrição: Remedio
+------------------------------
